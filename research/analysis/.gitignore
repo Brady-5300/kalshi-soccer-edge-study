@@ -1,0 +1,8 @@
+# Downloaded data and caches the scripts create
+fd/
+kthin/
+kmin/
+kplay/
+*.json
+*.out
+__pycache__/

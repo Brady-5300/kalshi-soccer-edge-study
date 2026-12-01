@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300" role="img" aria-label="Every signal found was between minus 0.2 and plus 1.2 cents per contract, below the 2.25 cent one-way and 4.5 cent round-trip cost of trading on Kalshi.">
+  <style>
+    text { font-family: "Segoe UI", Helvetica, Arial, sans-serif; font-size: 12px; fill: #17211c; }
+    .axis { font-family: Consolas, Menlo, monospace; font-size: 11px; fill: #56645c; }
+    .cost { font-size: 11px; font-weight: 600; fill: #8a6d1d; }
+  </style>
+  <rect width="640" height="300" rx="8" fill="#fbfcfb"/>
+  <!-- scale: x = 312 + cents * 52 (0 at 312, 1c per 52px) -->
+  <g stroke="#d6ddd8" stroke-width="1">
+    <line x1="260" y1="20" x2="260" y2="250"/>
+    <line x1="364" y1="20" x2="364" y2="250"/>
+    <line x1="416" y1="20" x2="416" y2="250"/>
+    <line x1="468" y1="20" x2="468" y2="250"/>
+    <line x1="520" y1="20" x2="520" y2="250"/>
+    <line x1="572" y1="20" x2="572" y2="250"/>
+  </g>
+  <line x1="312" y1="20" x2="312" y2="250" stroke="#56645c" stroke-width="1"/>
+  <text class="axis" x="260" y="268" text-anchor="middle">−1¢</text>
+  <text class="axis" x="312" y="268" text-anchor="middle">0</text>
+  <text class="axis" x="364" y="268" text-anchor="middle">1¢</text>
+  <text class="axis" x="416" y="268" text-anchor="middle">2¢</text>
+  <text class="axis" x="468" y="268" text-anchor="middle">3¢</text>
+  <text class="axis" x="520" y="268" text-anchor="middle">4¢</text>
+  <text class="axis" x="572" y="268" text-anchor="middle">5¢</text>
+  <text class="axis" x="440" y="290" text-anchor="middle">cents per contract in the trade's favour (before costs)</text>
+
+  <text x="248" y="49" text-anchor="end">Lineup drift, lineups → kickoff (H4)</text>
+  <rect x="312" y="36" width="62.4" height="20" fill="#1d6b48"/>
+  <text class="axis" x="380" y="50">+1.2</text>
+
+  <text x="248" y="99" text-anchor="end">Kalshi vs Betfair avg gap (H2/H3)</text>
+  <rect x="312" y="86" width="26" height="20" fill="#1d6b48"/>
+  <text class="axis" x="344" y="100">0.5</text>
+
+  <text x="248" y="149" text-anchor="end">Possession favourite, minute 2 (H6)</text>
+  <rect x="312" y="136" width="15.6" height="20" fill="#1d6b48"/>
+  <text class="axis" x="333" y="150">+0.3</text>
+
+  <text x="248" y="199" text-anchor="end">After a price jump, +5 min (H5)</text>
+  <rect x="301.6" y="186" width="10.4" height="20" fill="#a3412e"/>
+  <text class="axis" x="318" y="200">−0.2</text>
+
+  <line x1="429" y1="22" x2="429" y2="214" stroke="#8a6d1d" stroke-width="2" stroke-dasharray="5 4"/>
+  <text class="cost" x="429" y="229" text-anchor="middle">one-way cost ≈ 2.25¢</text>
+  <line x1="546" y1="22" x2="546" y2="214" stroke="#8a6d1d" stroke-width="2" stroke-dasharray="5 4"/>
+  <text class="cost" x="546" y="246" text-anchor="middle">round trip ≈ 4.5¢</text>
+</svg>
